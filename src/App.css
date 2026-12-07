@@ -1,0 +1,12 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header h1 {
+  color: #2563eb;
+  font-size: 48px;
+  font-weight: 700;
+}
