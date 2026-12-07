@@ -1,33 +1,25 @@
-
 # SportStore
 
 ## Descripción
 SportStore es un proyecto de e-commerce desarrollado con React. Su temática está orientada a la venta online de artículos deportivos.
 
 ## Tecnologías utilizadas
-- React 19
+- React
 - JavaScript
 - Vite
 - CSS
 - Node.js
 - npm
 
-## Instalación
+## Estructura del proyecto
+- `src/`: contiene el código fuente de la aplicación.
+- `src/components/`: contiene los componentes reutilizables.
+- `src/App.jsx`: componente principal.
+- `src/main.jsx`: punto de entrada de React.
 
-Clonar el repositorio:
-
-```bash
-git clone URL_DEL_REPOSITORIO
-```
+## Instalación y ejecución
 
 Instalar las dependencias:
 
 ```bash
 npm install
-```
-
-Ejecutar el proyecto:
-
-```bash
-npm run dev
-```
